@@ -40,6 +40,6 @@ Setup instructions, configuration reference, and operational guides are also ava
 | Section | Description |
 |---------|-------------|
 | [Getting Started](docs/getting-started/) | Prerequisites, credentials, configuration |
-| [Deployment](docs/deployment/) | Infrastructure, services, Cloudera Manager, clusters |
+| [Deployment](docs/deployment/) | Infrastructure, services, Cloudera Manager, clusters, optional [Ranger policies](docs/deployment/ranger-policies.md) |
 | [Operations](docs/operations/) | Accessing endpoints, SSH, tear down |
 | [Reference](docs/reference/) | Architecture, execution environment |
