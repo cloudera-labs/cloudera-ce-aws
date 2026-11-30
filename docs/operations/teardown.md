@@ -38,14 +38,3 @@ ansible-navigator run playbooks/infrastructure-teardown.yml -e @config.yml
 
 !!! tip
     Planning to use this deployment again? [Pause and Resume](pause-resume.md) stops it without destroying anything.
-
-## Partial Tear Down
-
-If you only want to remove the Terraform-managed infrastructure without destroying everything:
-
-```bash
-cd tf_cluster_aws
-terraform destroy
-```
-
-This gives you more control over what gets removed and lets you inspect the plan before confirming.
