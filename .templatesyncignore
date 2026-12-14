@@ -38,6 +38,7 @@
 :!playbooks/templates/ipa-rewrite.conf.j2
 :!playbooks/templates/knox.caddyfile.j2
 :!playbooks/templates/pgadmin.caddyfile.j2
+:!playbooks/templates/keycloak.caddyfile.j2
 :!playbooks/templates/summary.caddyfile.j2
 :!playbooks/templates/tf_cluster_aws.tfvars.j2
 

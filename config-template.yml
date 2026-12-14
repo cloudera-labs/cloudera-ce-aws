@@ -64,7 +64,7 @@ owner_email: "{{ mandatory }}" # Used for resource tagging and pgAdmin login
 # ecs_parcel_repo_url: https://archive.cloudera.com/p/cdp-pvc-ds/{{ ecs_version }}/parcels/
 
 ### Feature toggles
-#
+# enable_keycloak: true
 # enable_prometheus: true                       # Node Exporter, Prometheus, Grafana
 # enable_freeipa_wildcard_profile: true         # Wildcard cert profile in FreeIPA (ECS)
 # enable_postgres_tls: true                     # PostgreSQL TLS enrollment via FreeIPA
@@ -80,6 +80,7 @@ owner_email: "{{ mandatory }}" # Used for resource tagging and pgAdmin login
 # database_admin_password: "{{ common_password }}"
 # pgadmin_default_email: "{{ owner_email }}"
 # pgadmin_default_password: "{{ common_password }}"
+# keycloak_admin_password: "{{ common_password }}"
 
 ### Services credentials
 #
