@@ -53,4 +53,4 @@ config.yml
 *.crt
 
 # Documentation build artifacts
-docs/zensical/_build
+site/
