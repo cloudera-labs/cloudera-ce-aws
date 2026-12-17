@@ -20,7 +20,7 @@ repo_url = "https://github.com/cloudera-labs/cloudera-ce-aws.git"
 repo_name = "cloudera-ce-aws"
 
 docs_dir = "docs"
-site_dir = "docs/zensical/_build"
+site_dir = "site"
 use_directory_urls = false
 extra_css = ["assets/stylesheets/extra.css"]
 
